@@ -1,5 +1,5 @@
 """
-WSGI config for drishti_doctor project.
+WSGI config for bringmycare_doctor project.
 
 It exposes the WSGI callable as a module-level variable named ``application``.
 
@@ -11,6 +11,6 @@ import os
 
 from django.core.wsgi import get_wsgi_application
 
-os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'drishti_doctor.settings')
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'bringmycare_doctor.settings')
 
 application = get_wsgi_application()

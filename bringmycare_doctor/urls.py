@@ -1,5 +1,5 @@
 """
-URL configuration for drishti_doctor project.
+URL configuration for bringmycare_doctor project.
 
 The `urlpatterns` list routes URLs to views. For more information please see:
     https://docs.djangoproject.com/en/5.0/topics/http/urls/
@@ -20,7 +20,7 @@ from django.contrib import admin
 from django.urls import path,include
 
 urlpatterns = [
-    path('drishti_doctor/admin/', admin.site.urls),
-    path("drishti_doctor/api/",include("doctorApp.urls")),
+    path('bringmycare_doctor/admin/', admin.site.urls),
+    path("bringmycare_doctor/api/",include("doctorApp.urls")),
 ]+ static(settings.STATIC_URL, document_root=settings.STATIC_ROOT) + static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)
 
